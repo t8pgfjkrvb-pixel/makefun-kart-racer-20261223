@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-grid.jpg", "query": "?shot=1&seed=14" },
+  { "name": "2-item-battle.jpg", "query": "?shot=2&seed=14" },
+  { "name": "3-hud-lap2.jpg", "query": "?shot=3&seed=14" },
+  { "name": "4-podium-report.jpg", "query": "?shot=4&seed=14" }
+]
